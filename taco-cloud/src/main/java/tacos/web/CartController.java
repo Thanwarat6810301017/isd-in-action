@@ -36,5 +36,4 @@ public class CartController {
     log.info("Removed taco at index {}. Remaining: {}", index, tacoOrder.getTacos().size());
     return "redirect:/cart";
   }
-
 }

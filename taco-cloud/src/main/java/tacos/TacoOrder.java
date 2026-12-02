@@ -64,7 +64,6 @@ public class TacoOrder implements Serializable {
     this.tacos.add(taco);
   }
 
-
   public BigDecimal getTotalPrice() {
     BigDecimal total = BigDecimal.ZERO;
     for (Taco taco : tacos) {
@@ -76,5 +75,5 @@ public class TacoOrder implements Serializable {
   if (index >= 0 && index < this.tacos.size()) {
     this.tacos.remove(index);
   }
-  }
+}
 }
