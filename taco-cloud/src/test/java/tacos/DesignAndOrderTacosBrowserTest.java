@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
@@ -34,6 +35,10 @@ public class DesignAndOrderTacosBrowserTest {
   @AfterAll
   public static void closeBrowser() {
     browser.quit();
+  }
+    @AfterEach
+  public void clearSession() {
+    browser.manage().deleteAllCookies();
   }
 
   @Test
