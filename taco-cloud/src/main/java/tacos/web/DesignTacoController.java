@@ -65,10 +65,17 @@ public class DesignTacoController {
   }
 
   @ModelAttribute(name = "user")
+<<<<<<< HEAD
   public User user(Principal principal){
     String username = principal.getName();
     User user = userRepo.findByUsername(username);
     return user;
+=======
+  public User user(Principal principal) {
+	    String username = principal.getName();
+	    User user = userRepo.findByUsername(username);
+	    return user;
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   }
 
   @GetMapping

@@ -10,8 +10,12 @@ logging:
     root: INFO
     tacos: INFO
     "[org.springframework.security]": INFO
+<<<<<<< HEAD
     "[org.springframework.web]": 
     '[org.thymeleaf.expression.ExecutionInfo]': 
+=======
+    "[org.springframework.web]": INFO
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   pattern:
     console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
   file:

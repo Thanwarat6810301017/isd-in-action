@@ -16,12 +16,20 @@ import tacos.data.UserRepository;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   @Bean
   public PasswordEncoder passwordEncoder() {
     return new BCryptPasswordEncoder();
   }
+<<<<<<< HEAD
   
+=======
+
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   @Bean
   public UserDetailsService userDetailsService(UserRepository userRepo) {
     return username -> {
@@ -29,21 +37,36 @@ public class SecurityConfig {
       if (user != null) {
         return user;
       }
+<<<<<<< HEAD
       throw new UsernameNotFoundException(
                       "User '" + username + "' not found");
     };
   }
   
+=======
+      throw new UsernameNotFoundException("User '" + username + "' not found");
+    };
+  }
+
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   @Bean
   public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
     return http
         .authorizeHttpRequests(auth -> auth
+<<<<<<< HEAD
             .requestMatchers("/design","/cart/**", "/orders/**").hasRole("USER")
+=======
+            .requestMatchers("/design", "/cart/**", "/orders/**").hasRole("USER")
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
             .anyRequest().permitAll()
         )
         .formLogin(form -> form
             .loginPage("/login")
+<<<<<<< HEAD
             .defaultSuccessUrl("/design",true)
+=======
+            .defaultSuccessUrl("/design", true)
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
         )
         .logout(logout -> logout
             .logoutSuccessUrl("/")
@@ -56,5 +79,8 @@ public class SecurityConfig {
         )
         .build();
   }
+<<<<<<< HEAD
   
+=======
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 }
