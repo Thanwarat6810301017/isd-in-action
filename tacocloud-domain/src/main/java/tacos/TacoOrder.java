@@ -36,9 +36,6 @@ public class TacoOrder implements Serializable {
   @ManyToOne
   private User user;
 
-  @ManyToOne 
-  private User user;
-
   @NotBlank(message="Delivery name is required")
   private String deliveryName;
 
@@ -78,9 +75,10 @@ public class TacoOrder implements Serializable {
     }
     return total;
   }
+
   public void removeTaco(int index) {
-  if (index >= 0 && index < this.tacos.size()) {
-    this.tacos.remove(index);
+    if (index >= 0 && index < this.tacos.size()) {
+      this.tacos.remove(index);
+    }
   }
-}
 }
