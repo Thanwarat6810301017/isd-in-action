@@ -18,7 +18,7 @@ import tacos.Taco;
 import tacos.data.TacoRepository;
 
 @RestController
-@RequestMapping(path="/api/tacos",                      // <1>
+@RequestMapping(path={"/api/tacos", "/api/mytaco"},                      // <1>
                 produces="application/json")
 @CrossOrigin(origins="http://tacocloud:8080")        // <2>
 public class TacoController {
